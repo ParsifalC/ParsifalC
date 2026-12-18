@@ -117,12 +117,25 @@ Hangzhou, China · [MoyuFamily](https://github.com/MoyuFamily) · [老司机技�
 
 <div align="center">
 
-### 🚀 Featured Open-Source Projects
+### 🚀 Featured Projects
 
 </div>
 
 <table>
 <tr>
+<td width="50%">
+
+#### 🤖 [Ahda（阿搭）](https://izmw.me/#project/ahda)
+
+**桌边手机个人桌面助理**
+
+Cross-platform desk-side AI companion using a bedside/desk phone as an expressive dual-pupil stage and ambient sensor — powered by a shared C++20 core, iOS/HarmonyOS apps, Go local hub, and ESP32 servo dock.
+
+`C++20` `Swift` `HarmonyOS` `Go` `ESP32`
+
+[![Explore on izmw.me](https://img.shields.io/badge/Showcase-View_on_izmw.me-102319?style=flat-square&labelColor=0D1117&color=58FFAE)](https://izmw.me/#project/ahda)
+
+</td>
 <td width="50%">
 
 #### ⚙️ [FlowPilot (`codex-flow`)](https://github.com/ParsifalC/codex-flow)
@@ -136,7 +149,9 @@ Adaptive multi-agent strategy runtime for Codex with dynamic worker budgeting, d
 ![Stars](https://img.shields.io/github/stars/ParsifalC/codex-flow?style=social)
 
 </td>
-<td width="50%">
+</tr>
+<tr>
+<td>
 
 #### 🔀 [AI Relay](https://github.com/MoyuFamily/ai-relay)
 
@@ -149,8 +164,34 @@ Personal multi-relay gateway for Claude Code, Codex & Gemini Native (`/v1beta`) 
 ![Stars](https://img.shields.io/github/stars/MoyuFamily/ai-relay?style=social)
 
 </td>
+<td>
+
+#### 🛰️ [Moyu VPS Deploy](https://izmw.me/#project/moyu-fleet)
+
+**多节点基础设施与工作负载运维平台**
+
+Unified multi-node deployment and workload control plane decoupling application builds from delivery, with pinned releases, health checks, and centralized diagnostics.
+
+`Python` `Linux` `Docker` `GitHub Actions`
+
+[![Explore on izmw.me](https://img.shields.io/badge/Showcase-View_on_izmw.me-102319?style=flat-square&labelColor=0D1117&color=58FFAE)](https://izmw.me/#project/moyu-fleet)
+
+</td>
 </tr>
 <tr>
+<td>
+
+#### 🔄 [Moyu Renew](https://izmw.me/#project/moyu-renew)
+
+**全自动资源保活与续期编排平台**
+
+Multi-provider cloud & device keepalive and auto-renewal orchestration platform with warm session management, failure classification, diagnostics, and seamless human handoff.
+
+`Python` `SeleniumBase` `Requests` `Docker`
+
+[![Explore on izmw.me](https://img.shields.io/badge/Showcase-View_on_izmw.me-102319?style=flat-square&labelColor=0D1117&color=58FFAE)](https://izmw.me/#project/moyu-renew)
+
+</td>
 <td>
 
 #### 📱 [Harmony Pilot](https://github.com/MoyuFamily/moyu-harmony-pilot)
@@ -164,53 +205,12 @@ Non-intrusive HarmonyOS NEXT (5/6+) Python automation engine built on official `
 ![Stars](https://img.shields.io/github/stars/MoyuFamily/moyu-harmony-pilot?style=social)
 
 </td>
-<td>
-
-#### 🎙️ [Agent Roundtable](https://github.com/MoyuFamily/agent-roundtable)
-
-**多 Agent 结构化圆桌讨论引擎**
-
-Zero-dependency multi-agent discussion engine organizing structured turns, evidence citation validation, consensus/divergence tracking, and web replay — published on PyPI and ClawHub.
-
-`Python` `SQLite` `Multi-Agent` `PyPI`
-
-![Stars](https://img.shields.io/github/stars/MoyuFamily/agent-roundtable?style=social)
-
-</td>
-</tr>
-<tr>
-<td>
-
-#### 🔑 [agy-switcher](https://github.com/ParsifalC/agy-switcher)
-
-**Google Antigravity 纯本地多账号切换 CLI**
-
-Zero-network, single-binary Swift 6 CLI for macOS & Windows — no proxy or pool, non-revoking onboarding, transactional rollback, and encrypted cross-device migration via native Keychain/DPAPI.
-
-`Swift 6` `CLI` `macOS` `Windows`
-
-![Stars](https://img.shields.io/github/stars/ParsifalC/agy-switcher?style=social)
-
-</td>
-<td>
-
-#### 🎨 [CPCollectionViewKit](https://github.com/ParsifalC/CPCollectionViewKit)
-
-**iOS UICollectionView 布局与连续转场组件**
-
-A collection of custom `UICollectionView` layouts and smooth interactive transitions — wheel, circle, and card arrangements crafted in Swift & UIKit.
-
-`Swift` `UIKit` `UICollectionView` `Animation`
-
-![Stars](https://img.shields.io/github/stars/ParsifalC/CPCollectionViewKit?style=social)
-
-</td>
 </tr>
 </table>
 
 <div align="center">
 
-✨ *Want to see the full 16-project portfolio — including **Ahda**, **Moyu VPS Deploy**, **Moyu Renew**, **TeacherCinnamoroll**, and **Saylo**?*<br />
+✨ *Explore all 16 works — including **TeacherCinnamoroll**, **Saylo**, [**Agent Roundtable**](https://github.com/MoyuFamily/agent-roundtable), [**agy-switcher**](https://github.com/ParsifalC/agy-switcher), and [**CPCollectionViewKit**](https://github.com/ParsifalC/CPCollectionViewKit)*<br />
 👉 **[Step into the 3D Gallery at izmw.me ↗](https://izmw.me/)**
 
 </div>
