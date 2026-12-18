@@ -15,6 +15,10 @@
 <!-- Typing animation for motto -->
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=400&size=16&pause=2000&color=7EE787&center=true&vCenter=true&width=500&height=40&lines=%22Let+agents+handle+the+boring+stuff%22)](https://git.io/typing-svg)
 
+<br />
+
+[![Enter The Construct](https://img.shields.io/badge/🌐_Personal_Site-izmw.me_·_Enter_The_Construct-102319?style=for-the-badge&labelColor=0D1117&color=58FFAE)](https://izmw.me/)
+
 </div>
 
 ---
@@ -27,7 +31,7 @@
 
 > **Hangzhou-based engineer who went from crafting iOS interfaces to building AI-powered systems.**
 
-Started as an iOS developer in **2014**, deep-diving into Swift, UICollectionView layouts, and smooth animations. But the AI wave pulled me into a much bigger playground — now I build **full-stack applications** and **AI agent systems** that actually solve real problems.
+Started as an iOS developer in **2014**, deep-diving into Swift, UICollectionView layouts, and smooth animations. Now I build **AI products**, **multi-agent orchestration frameworks**, **desktop companions**, and **automation infrastructure** — bringing interaction craftsmanship into practical, maintainable systems.
 
 <table>
 <tr>
@@ -35,30 +39,30 @@ Started as an iOS developer in **2014**, deep-diving into Swift, UICollectionVie
 
 🔭 **Current Focus**
 
-`AI Agent Frameworks` · `Multi-Provider LLM Routing` · `Automated Workflows`
+`AI Agent Orchestration` · `Multi-Provider LLM Routing` · `Cross-Platform Automation`
 
 </td>
 <td align="center" width="50%">
 
 🌱 **What I'm Building**
 
-Tools that make AI agents **collaborate**, **communicate**, and **get work done**
+Desk-side AI companions, agent runtimes, and tools that **collaborate**, **observe**, and **get work done**
 
 </td>
 </tr>
 <tr>
 <td align="center">
 
-💡 **Philosophy**
+🌐 **Digital Gallery**
 
-*Ship fast, automate everything, let agents handle the boring stuff*
+[izmw.me — The Construct](https://izmw.me/) · [作品索引](https://izmw.me/#index) · [阅览室](https://izmw.me/writing/)
 
 </td>
 <td align="center">
 
-📍 **Location** · 🏢 **Org**
+📍 **Location** · 🏢 **Community**
 
-Hangzhou, China · [老司机技术](https://github.com/SwiftOldDriver)
+Hangzhou, China · [MoyuFamily](https://github.com/MoyuFamily) · [老司机技术](https://github.com/SwiftOldDriver)
 
 </td>
 </tr>
@@ -79,7 +83,8 @@ Hangzhou, China · [老司机技术](https://github.com/SwiftOldDriver)
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![TypeScript](https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white)
 ![Swift](https://img.shields.io/badge/Swift-FA7343?style=for-the-badge&logo=swift&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
+![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 ![Objective-C](https://img.shields.io/badge/Objective--C-438EFF?style=for-the-badge&logo=apple&logoColor=white)
 
 </details>
@@ -102,8 +107,9 @@ Hangzhou, China · [老司机技术](https://github.com/SwiftOldDriver)
 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white)
 ![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB)
-![Taro](https://img.shields.io/badge/Taro-3B82F6?style=for-the-badge&logo=taro&logoColor=white)
+![Three.js](https://img.shields.io/badge/Three.js-000000?style=for-the-badge&logo=threedotjs&logoColor=white)
 ![iOS](https://img.shields.io/badge/iOS-000000?style=for-the-badge&logo=apple&logoColor=white)
+![HarmonyOS](https://img.shields.io/badge/HarmonyOS_NEXT-0A59F7?style=for-the-badge&logo=harmonyos&logoColor=white)
 
 </details>
 
@@ -111,7 +117,7 @@ Hangzhou, China · [老司机技术](https://github.com/SwiftOldDriver)
 
 <div align="center">
 
-### 🚀 Featured Projects
+### 🚀 Featured Open-Source Projects
 
 </div>
 
@@ -119,88 +125,95 @@ Hangzhou, China · [老司机技术](https://github.com/SwiftOldDriver)
 <tr>
 <td width="50%">
 
-#### 🛰️ [Moyu VPS Deploy](https://github.com/MoyuFamily/moyu-vps-deploy)
+#### ⚙️ [FlowPilot (`codex-flow`)](https://github.com/ParsifalC/codex-flow)
 
-**多 VPS Fleet 编排与部署平台**
+**Codex 多 Agent 策略编排引擎**
 
-Unified fleet orchestration for Pterodactyl and SSH/systemd hosts, covering Core Runtime delivery, workload lifecycle, and proxy control.
+Adaptive multi-agent strategy runtime for Codex with dynamic worker budgeting, deterministic zero-cost telemetry, conversation analysis, and a native macOS SwiftUI floating overlay.
 
-`Python` `VPS` `Pterodactyl` `systemd`
-
-![Stars](https://img.shields.io/github/stars/MoyuFamily/moyu-vps-deploy?style=social)
-
-</td>
-<td width="50%">
-
-#### 🔀 [AI Relay](https://github.com/ParsifalC/ai-relay)
-
-**个人 AI 中转站**
-
-Smart routing hub for multiple AI providers (OpenAI, Claude, Gemini) with automatic fallback, usage tracking, and cost optimization.
-
-`Python` `FastAPI` `Multi-Provider` `API Gateway`
-
-![Stars](https://img.shields.io/github/stars/ParsifalC/ai-relay?style=social)
-
-</td>
-</tr>
-<tr>
-<td>
-
-#### ⚙️ [codex-flow](https://github.com/ParsifalC/codex-flow)
-
-**Codex 多 Agent 智能编排**
-
-Capability-aware Codex orchestration that adaptively routes Parent/Worker models and reasoning effort, with deterministic per-task usage telemetry.
-
-`Codex` `Multi-Agent` `Python` `Telemetry`
+`Python` `SwiftUI` `Multi-Agent` `Telemetry`
 
 ![Stars](https://img.shields.io/github/stars/ParsifalC/codex-flow?style=social)
 
 </td>
-<td>
+<td width="50%">
 
-#### 🔐 [Moyu TG Relay](https://github.com/MoyuFamily/moyu-tg-relay)
+#### 🔀 [AI Relay](https://github.com/MoyuFamily/ai-relay)
 
-**安全的 Telegram 交互中继服务**
+**个人多中转 AI API 网关 & 本地 CLI**
 
-Production-hardened Telegram relay for one-time OTP, constrained auto-confirmation, and recoverable human fallback in automated workflows.
+Personal multi-relay gateway for Claude Code, Codex & Gemini Native (`/v1beta`) with tier routing, multi-key pool strategies, 429 cooldown, balance probe, and an embedded-console local CLI.
 
-`Python` `Telegram` `Telethon` `Docker`
+`TypeScript` `Next.js` `Docker` `API Gateway`
 
-![Stars](https://img.shields.io/github/stars/MoyuFamily/moyu-tg-relay?style=social)
+![Stars](https://img.shields.io/github/stars/MoyuFamily/ai-relay?style=social)
 
 </td>
 </tr>
 <tr>
 <td>
 
-#### 🎙️ [Roundtable](https://github.com/ParsifalC/roundtable)
+#### 📱 [Harmony Pilot](https://github.com/MoyuFamily/moyu-harmony-pilot)
 
-**AI 多 Agent 圆桌讨论工具**
+**纯血鸿蒙无侵入自动化引擎与任务桥**
 
-Multiple AI agents discuss topics from different perspectives, generating insightful multi-angle analysis. Supports Hermes, ClawHub, and PyPI distribution.
+Non-intrusive HarmonyOS NEXT (5/6+) Python automation engine built on official `hdc` / `uitest`, featuring read-only defaults, low-token semantic UI snapshots, CLI, MCP, and plugin contracts.
 
-`Python` `AI` `Multi-Agent` `Open Source`
+`Python` `HarmonyOS NEXT` `CLI` `MCP`
 
-![Stars](https://img.shields.io/github/stars/ParsifalC/roundtable?style=social)
+![Stars](https://img.shields.io/github/stars/MoyuFamily/moyu-harmony-pilot?style=social)
 
 </td>
 <td>
 
-#### 📰 [iOS Weekly](https://github.com/SwiftOldDriver/iOS-Weekly)
+#### 🎙️ [Agent Roundtable](https://github.com/MoyuFamily/agent-roundtable)
 
-**老司机技术 iOS 周报**
+**多 Agent 结构化圆桌讨论引擎**
 
-Weekly curated iOS development news, tips, and tutorials from the Swift Old Driver community.
+Zero-dependency multi-agent discussion engine organizing structured turns, evidence citation validation, consensus/divergence tracking, and web replay — published on PyPI and ClawHub.
 
-`Swift` `iOS` `Weekly` `Community`
+`Python` `SQLite` `Multi-Agent` `PyPI`
 
-![Stars](https://img.shields.io/github/stars/SwiftOldDriver/iOS-Weekly?style=social)
+![Stars](https://img.shields.io/github/stars/MoyuFamily/agent-roundtable?style=social)
+
+</td>
+</tr>
+<tr>
+<td>
+
+#### 🔑 [agy-switcher](https://github.com/ParsifalC/agy-switcher)
+
+**Google Antigravity 纯本地多账号切换 CLI**
+
+Zero-network, single-binary Swift 6 CLI for macOS & Windows — no proxy or pool, non-revoking onboarding, transactional rollback, and encrypted cross-device migration via native Keychain/DPAPI.
+
+`Swift 6` `CLI` `macOS` `Windows`
+
+![Stars](https://img.shields.io/github/stars/ParsifalC/agy-switcher?style=social)
+
+</td>
+<td>
+
+#### 🎨 [CPCollectionViewKit](https://github.com/ParsifalC/CPCollectionViewKit)
+
+**iOS UICollectionView 布局与连续转场组件**
+
+A collection of custom `UICollectionView` layouts and smooth interactive transitions — wheel, circle, and card arrangements crafted in Swift & UIKit.
+
+`Swift` `UIKit` `UICollectionView` `Animation`
+
+![Stars](https://img.shields.io/github/stars/ParsifalC/CPCollectionViewKit?style=social)
 
 </td>
 </tr>
 </table>
+
+<div align="center">
+
+✨ *Want to see the full 16-project portfolio — including **Ahda**, **Moyu VPS Deploy**, **Moyu Renew**, **TeacherCinnamoroll**, and **Saylo**?*<br />
+👉 **[Step into the 3D Gallery at izmw.me ↗](https://izmw.me/)**
+
+</div>
 
 ---
 
@@ -232,6 +245,7 @@ Weekly curated iOS development news, tips, and tutorials from the Swift Old Driv
 
 <br />
 
+[![Website](https://img.shields.io/badge/Website-izmw.me-58FFAE?style=social&logo=safari)](https://izmw.me/)
 [![GitHub followers](https://img.shields.io/github/followers/ParsifalC?style=social)](https://github.com/ParsifalC)
 [![GitHub stars](https://img.shields.io/github/stars/ParsifalC?style=social)](https://github.com/ParsifalC)
 
